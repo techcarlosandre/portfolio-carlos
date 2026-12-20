@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio.techcarlos.com.br"),
   title: "Carlos André | Desenvolvedor Full-Stack",
   description:
-    "Portfólio de Carlos André — Desenvolvedor Full-Stack especializado em Next.js, React, TypeScript, Python e automações inteligentes. Criando plataformas SaaS de alta performance com UI premium.",
+    "Portfólio de Carlos André — Desenvolvedor Full-Stack e Mobile com Vue/Nuxt, React/Next.js, Flutter, Python/Django, Java/Spring Boot, automação e IA.",
   keywords: [
     "desenvolvedor full-stack",
     "Next.js",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     title: "Carlos André | Desenvolvedor Full-Stack",
     description:
-      "Desenvolvedor Full-Stack especializado em Next.js, React, TypeScript e automações com IA. Criando soluções digitais de alto desempenho.",
+      "Desenvolvedor Full-Stack e Mobile: sites, sistemas, aplicativos, APIs, infraestrutura, automação e IA.",
     siteName: "Carlos André Portfolio",
     images: [
       {
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Carlos André | Desenvolvedor Full-Stack",
     description:
-      "Desenvolvedor Full-Stack especializado em Next.js, React, TypeScript e automações com IA.",
+      "Desenvolvedor Full-Stack e Mobile: sites, sistemas, aplicativos, APIs, infraestrutura, automação e IA.",
     images: ["/eu.webp"],
   },
   robots: {

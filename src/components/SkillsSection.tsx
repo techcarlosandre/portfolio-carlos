@@ -12,6 +12,9 @@ const TECH_ICONS: Record<string, { slug: string; color: string; label: string }>
   "React": { slug: "react", color: "#61DAFB", label: "React" },
   "Next.js": { slug: "nextdotjs", color: "#ffffff", label: "Next.js" },
   "Vue.js": { slug: "vuedotjs", color: "#4FC08D", label: "Vue.js" },
+  "Nuxt.js": { slug: "nuxt", color: "#00DC82", label: "Nuxt.js" },
+  "Vuetify": { slug: "vuetify", color: "#1867C0", label: "Vuetify" },
+  "MySQL": { slug: "mysql", color: "#4479A1", label: "MySQL" },
   "Node.js": { slug: "nodedotjs", color: "#339933", label: "Node.js" },
   "RabbitMQ": { slug: "rabbitmq", color: "#FF6600", label: "RabbitMQ" },
   "Python": { slug: "python", color: "#3776AB", label: "Python" },
@@ -306,10 +309,10 @@ export const SkillsSection = ({
   const { t } = useApp();
   const [pausedRow, setPausedRow] = useState<Record<number, boolean>>({});
 
-  const row1 = ["JS", "TS", "React", "Next.js", "Vue.js", "Node.js", "RabbitMQ", "Framer Motion"];
-  const row2 = ["Java", "Spring", "GraphQL", "Prisma", "Supabase", "REST API", "Django", "pgvector"];
-  const row3 = ["Git", "Docker", "N8N", "Figma", "Grafana", "Chatwoot", "LLMs", "Redis"];
-  const row4 = ["Python", "PostgreSQL", "Tailwind", "Flask", "MCP", "Flutter", "Axios", "AWS"];
+  const row1 = ["JS", "TS", "React", "Next.js", "Vue.js", "Nuxt.js", "Vuetify", "Flutter"];
+  const row2 = ["Python", "Django", "Java", "Spring", "REST API", "GraphQL", "PostgreSQL", "MySQL"];
+  const row3 = ["Prisma", "Supabase", "Docker", "AWS", "Git", "N8N", "Chatwoot", "LLMs"];
+  const row4 = ["MCP", "pgvector", "Tailwind", "Figma", "Grafana", "Node.js", "Flask", "Framer Motion"];
 
   return (
     <section id="skills" className="py-16 md:py-24 px-4 border-t border-border/40 bg-bg/10 relative overflow-hidden">

@@ -9,8 +9,8 @@ const SYSTEM_PROMPT = `Você é o assistente de IA do portfólio de Carlos Andr�
 ## Sobre Carlos André
 
 **Perfil:**
-- Desenvolvedor Full-Stack especializado em Next.js, React, TypeScript, Python e Java/Spring Boot
-- Estudante de Sistemas de Informação na Estácio (5º período)
+- Desenvolvedor Full-Stack e Mobile: Vue/Nuxt/Vuetify, React/Next.js, Flutter, Python/Django REST Framework, Java/Spring Boot, automação e IA
+- Estudante de Sistemas de Informação na Estácio (6º período)
 - Freelancer aberto a projetos e novas oportunidades
 - Especialista em construir plataformas de alta performance com UI premium
 - Localização: Rio de Janeiro, Brasil
@@ -27,11 +27,11 @@ const SYSTEM_PROMPT = `Você é o assistente de IA do portfólio de Carlos Andr�
 - **Neo Vertex (Front-End & QA)** (2026): Engenharia de front-end com Next.js e testes de qualidade de APIs REST em Java/Spring Boot
 
 **Stack Técnica:**
-- Backend: Python, Django, Node.js, Java, Spring Boot, Prisma, PostgreSQL, Supabase, Docker
-- Frontend: Vue.js, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Framer Motion
-- Mobile: Flutter, Apps Híbridos/Nativos
-- IA & Automação: Google Gemini API, LLMs, N8N, WhatsApp API, Instagram API
-- DevOps: Git, GitHub, Vercel, Coolify, Docker, Figma
+- Front-end & Mobile: Vue.js, Nuxt.js, Vuetify, React, Next.js, TypeScript, JavaScript, Flutter
+- Back-end & APIs: Python, Django REST Framework, Java/Spring Boot (validação/APIs REST), REST, GraphQL
+- Bancos de Dados & BaaS: PostgreSQL, MySQL, Prisma, Supabase
+- DevOps, Cloud & Infra: Docker, AWS EC2, VPS própria (Contabo) com Coolify
+- Automação & IA: n8n, Chatwoot, LLMs, pipelines de RAG, MCP
 
 **Idiomas:**
 - Português: Nativo
