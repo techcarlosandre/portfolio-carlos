@@ -78,14 +78,14 @@ Sistema integrado de gestão médica e prontuário eletrônico (PEP) focado em u
 *   Desenvolvimento de agente conversacional de IA utilizando arquitetura RAG (Retrieval-Augmented Generation) com base de conhecimento clínica, orquestrando atendimentos automatizados no WhatsApp, Instagram e Web App.
 *   Implementação de pipeline no N8N integrado com API do Chatwoot e banco de dados relacional PostgreSQL para centralização omnicanal.
 *   Modelagem de banco de dados com isolamento transacional e triggers no PostgreSQL para validação de agendamentos concorrentes em tempo real, evitando conflitos de horários.
-*   Automação completa do funil de triagem inicial de pacientes, reduzindo em 100% o tempo de resposta e direcionando casos complexos para o time humano.
+*   Automação completa do funil de triagem inicial de pacientes, com respostas imediatas às dúvidas frequentes e direcionando casos complexos para o time humano.
 *   Integração de webhooks de conversão de tráfego pago (Meta Pixel/API de Conversão) com painel analítico no Grafana conectado ao banco de dados.
 *   Desenvolvimento de fluxo completo de onboarding de pacientes com ficha cadastral e anamnese responsiva, validado com testes unitários no comportamento da IA.
 
 ### 🚀 Neo Vertex (Consultoria em Tecnologia) — Desenvolvedor Front-End & QA Freelancer
-*Março/2026 – Abril/2026*  
+*Março/2026 – Julho/2026*  
 *   **Stack:** Next.js, React, TypeScript, Framer Motion, Figma, Java, Spring Boot.
-*   Engenharia de front-end do portal corporativo do zero utilizando Next.js (App Router), TypeScript e Tailwind CSS v4, alcançando pontuação máxima no Core Web Vitals.
+*   Engenharia de front-end do portal corporativo do zero utilizando Next.js (App Router), TypeScript e Tailwind CSS v4, com foco em performance e Core Web Vitals.
 *   Criação de animações e transições de tela altamente performáticas e fluidas utilizando Framer Motion, seguindo design system moderno e performático prototipado no Figma.
 *   Atuação focada em Quality Assurance (QA) em projetos corporativos robustos, projetando testes manuais e automatizados de endpoints de APIs REST construídas em Java com Spring Boot.
 *   Homologação completa de fluxos de dados ponta a ponta e automações corporativas em N8N antes da entrega dos produtos aos clientes finais.

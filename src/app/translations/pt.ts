@@ -14,16 +14,16 @@ export const pt = {
     cta: "Contate-me",
   },
   hero: {
-    badge: "Disponível para contratação plena",
+    badge: "Disponível para projetos freelancer remotos",
     title1: "Desenvolvedor",
     title2: "Full-Stack",
     typewriter: [
+      "Automações com IA no WhatsApp",
       "Sites & Sistemas Web",
-      "Aplicativos Mobile",
-      "Robôs com IA",
+      "Integrações com APIs",
       "Automações Comerciais",
     ],
-    desc: "Construo produtos digitais que unem experiência premium, arquitetura sólida e impacto real para o negócio — do front-end ao back-end, com foco em performance, automação e conversão.",
+    desc: "Ajudo clínicas e pequenos negócios a automatizar o atendimento no WhatsApp com IA — e também crio sites e sistemas web com Vue, React, Next.js, Python e Django.",
     stat1v: "2+",
     stat1: "Anos de Prática",
     stat2v: "8+",
@@ -71,16 +71,16 @@ export const pt = {
     stats: [
       { value: "2+", label: "Anos de Experiência" },
       { value: "8+", label: "Projetos Entregues" },
-      { value: "30+", label: "Certificados" },
+      { value: "IA", label: "Automação & Integrações" },
     ],
     areasTitle: "Áreas de Atuação",
     areas: [
-      "Desenvolvimento Web",
-      "Desenvolvimento Front-End",
-      "Apps Mobile",
       "Automações com IA",
+      "Atendimento no WhatsApp",
+      "Desenvolvimento Web",
       "Integrações de Sistemas",
       "Backend & APIs",
+      "Desenvolvimento Front-End",
     ],
     educationTitle: "Formação Acadêmica",
     education: [
@@ -88,7 +88,7 @@ export const pt = {
         degree: "Bacharelado em Sistemas de Informação",
         institution: "Universidade Estácio de Sá",
         period: "2024 — Em andamento",
-        detail: "5º Período · Previsão de conclusão: Jun/2028",
+        detail: "6º Período · Previsão de conclusão: Jun/2028",
         icon: "🎓",
         status: "Em Andamento",
       },
@@ -762,6 +762,17 @@ export const pt = {
     cta: "Solicitar Orçamento",
     items: [
       {
+        icon: "🤖",
+        title: "Automações com Inteligência Artificial",
+        tag: "IA & Automação",
+        desc: "Robôs que atendem seus clientes no WhatsApp ou Instagram com respostas naturais e inteligentes — 24 horas por dia, sem precisar de uma pessoa disponível o tempo todo.",
+        highlights: [
+          "Atendimento automático no WhatsApp",
+          "Respostas inteligentes e humanizadas",
+          "Coleta dados e ajuda no agendamento",
+          "Encaminha para a equipe quando precisa de uma pessoa",
+        ],
+      },      {
         icon: "💻",
         title: "Sites & Sistemas Web",
         tag: "Web & Sistemas",
@@ -774,29 +785,18 @@ export const pt = {
         ],
       },
       {
-        icon: "📱",
-        title: "Aplicativos de Celular",
-        tag: "Aplicativos",
-        desc: "Desenvolvido aplicativos personalizados para Android e iPhone que levam seus produtos e serviços direto para a tela do seu cliente — práticos e intuitivos.",
+        icon: "🔌",
+        title: "Integrações & APIs",
+        tag: "Integrações",
+        desc: "Conecto WhatsApp, Instagram, CRMs, bancos de dados e sistemas que hoje não conversam entre si, usando APIs REST, webhooks e automações com n8n.",
         highlights: [
-          "Disponível para Android e iPhone",
-          "Interface simples e agradável",
-          "Notificações e alertas em tempo real",
-          "Funciona mesmo com internet fraca",
+          "APIs REST e webhooks",
+          "n8n e Chatwoot",
+          "PostgreSQL e dashboards",
+          "Menos trabalho manual e retrabalho",
         ],
       },
-      {
-        icon: "🤖",
-        title: "Automações com Inteligência Artificial",
-        tag: "IA & Automação",
-        desc: "Robôs que atendem seus clientes no WhatsApp ou Instagram com respostas naturais e inteligentes — 24 horas por dia, sem precisar de uma pessoa disponível o tempo todo.",
-        highlights: [
-          "Atendimento automático no WhatsApp",
-          "Respostas inteligentes e humanizadas",
-          "Agenda horários e envia orçamentos sozinho",
-          "Filtra e encaminha clientes prontos para comprar",
-        ],
-      },
+
     ],
   },
   testimonials: {
@@ -940,7 +940,7 @@ export const pt = {
           "Desenvolvimento de agente conversacional de IA utilizando arquitetura RAG (Retrieval-Augmented Generation) com base de conhecimento clínica, orquestrando atendimentos automatizados no WhatsApp, Instagram e Web App.",
           "Implementação de pipeline no N8N integrado com API do Chatwoot e banco de dados relacional PostgreSQL para centralização omnicanal.",
           "Modelagem de banco de dados com isolamento transacional e triggers no PostgreSQL para validação de agendamentos concorrentes em tempo real, evitando conflitos de horários.",
-          "Automação completa do funil de triagem inicial de pacientes, reduzindo em 100% o tempo de resposta e direcionando casos complexos para o time humano.",
+          "Automação da triagem inicial de pacientes, com respostas imediatas às dúvidas frequentes e direcionamento dos casos complexos para o time humano.",
           "Integração de webhooks de conversão de tráfego pago (Meta Pixel/API de Conversão) com painel analítico no Grafana conectado ao banco de dados.",
           "Desenvolvimento de fluxo completo de onboarding de pacientes com ficha cadastral e anamnese responsiva, validado com testes unitários no comportamento da IA.",
         ],
@@ -948,7 +948,7 @@ export const pt = {
       {
         company: "Neo Vertex",
         title: "Desenvolvedor Front-End & QA Freelancer",
-        date: "Março/2026 – Abril/2026",
+        date: "Março/2026 – Julho/2026",
         link: "https://neovertex.top",
         stack: [
           "Next.js",
@@ -960,7 +960,7 @@ export const pt = {
           "Spring Boot",
         ],
         bullets: [
-          "Engenharia de front-end do portal corporativo do zero utilizando Next.js (App Router), TypeScript e Tailwind CSS v4, alcançando pontuação máxima no Core Web Vitals.",
+          "Engenharia de front-end do portal corporativo do zero utilizando Next.js (App Router), TypeScript e Tailwind CSS v4, com foco em performance e Core Web Vitals.",
           "Criação de animações e transições de tela altamente performáticas e fluidas utilizando Framer Motion, seguindo design system moderno e performático prototipado no Figma.",
           "Implantação e gerenciamento de infraestrutura em VPS (Hostinger) através do Coolify, integrando esteiras de CI/CD para deploys dinâmicos.",
           "Atuação focada em Quality Assurance (QA) em projetos corporativos robustos, projetando testes manuais e automatizados de endpoints de APIs REST construídas em Java com Spring Boot.",
@@ -975,7 +975,7 @@ export const pt = {
     titleHighlight: "Conversar?",
     subtitle: "Vamos Construir Algo Incrível",
     desc: "Tem uma ideia de projeto, quer automatizar algo no seu negócio ou simplesmente quer saber mais? Me manda uma mensagem — responderei o mais rápido possível.",
-    available: "Disponível para novos projetos",
+    available: "Disponível para projetos freelancer remotos",
   },
   footer: {
     copy: "© 2026 Carlos André. Todos os direitos reservados.",

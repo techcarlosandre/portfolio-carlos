@@ -16,16 +16,16 @@ export const en: TranslationSchema = {
     cta: "Contact Me",
   },
   hero: {
-    badge: "Available for full-time opportunities",
+    badge: "Available for remote freelance projects",
     title1: "Developer",
     title2: "Full-Stack",
     typewriter: [
+      "AI Automations on WhatsApp",
       "Websites & Web Systems",
-      "Mobile Applications",
-      "AI-Powered Bots",
+      "API Integrations",
       "Business Automations",
     ],
-    desc: "I build digital products that combine premium UX, solid architecture, and real business impact — from front-end to back-end, with a focus on performance, automation, and conversion.",
+    desc: "I help clinics and small businesses automate WhatsApp customer service with AI — and I also build websites and web systems with Vue, React, Next.js, Python, and Django.",
     stat1v: "2+",
     stat1: "Years of Practice",
     stat2v: "8+",
@@ -73,16 +73,16 @@ export const en: TranslationSchema = {
     stats: [
       { value: "2+", label: "Years of Experience" },
       { value: "8+", label: "Projects Delivered" },
-      { value: "30+", label: "Certificates" },
+      { value: "AI", label: "Automation & Integrations" },
     ],
     areasTitle: "Areas of Expertise",
     areas: [
-      "Web Development",
-      "Front-End Development",
-      "Mobile Apps",
       "AI Automations",
+      "WhatsApp Customer Service",
+      "Web Development",
       "System Integrations",
       "Backend & APIs",
+      "Front-End Development",
     ],
     educationTitle: "Education",
     education: [
@@ -90,7 +90,7 @@ export const en: TranslationSchema = {
         degree: "Bachelor in Information Systems",
         institution: "Estácio de Sá University",
         period: "2024 — In Progress",
-        detail: "5th Semester · Expected graduation: Jun/2028",
+        detail: "6th Semester · Expected graduation: Jun/2028",
         icon: "🎓",
         status: "In Progress",
       },
@@ -747,6 +747,17 @@ export const en: TranslationSchema = {
     cta: "Request a Quote",
     items: [
       {
+        icon: "🤖",
+        title: "AI-Powered Automations",
+        tag: "AI & Automation",
+        desc: "Bots that serve your customers on WhatsApp or Instagram with natural, intelligent responses — 24 hours a day, without needing someone available around the clock.",
+        highlights: [
+          "Automatic replies on WhatsApp",
+          "Smart and human-like responses",
+          "Collects details and helps with scheduling",
+          "Routes to the team when a person is needed",
+        ],
+      },      {
         icon: "💻",
         title: "Websites & Web Systems",
         tag: "Web & Systems",
@@ -759,29 +770,18 @@ export const en: TranslationSchema = {
         ],
       },
       {
-        icon: "📱",
-        title: "Mobile Applications",
-        tag: "Mobile Apps",
-        desc: "Custom apps for Android and iPhone that bring your products and services directly to your customers' screens — practical and intuitive.",
+        icon: "🔌",
+        title: "Integrations & APIs",
+        tag: "Integrations",
+        desc: "I connect WhatsApp, Instagram, CRMs, databases, and systems that do not talk to each other today, using REST APIs, webhooks, and n8n automations.",
         highlights: [
-          "Available on Android and iPhone",
-          "Simple and enjoyable interface",
-          "Real-time notifications and alerts",
-          "Works even on weak internet connections",
+          "REST APIs and webhooks",
+          "n8n and Chatwoot",
+          "PostgreSQL and dashboards",
+          "Less manual work and rework",
         ],
       },
-      {
-        icon: "🤖",
-        title: "AI-Powered Automations",
-        tag: "AI & Automation",
-        desc: "Bots that serve your customers on WhatsApp or Instagram with natural, intelligent responses — 24 hours a day, without needing someone available around the clock.",
-        highlights: [
-          "Automatic replies on WhatsApp",
-          "Smart and human-like responses",
-          "Schedules appointments and sends quotes alone",
-          "Filters and routes ready-to-buy customers",
-        ],
-      },
+
     ],
   },
   testimonials: {
@@ -925,7 +925,7 @@ export const en: TranslationSchema = {
           "Developed an autonomous AI conversational agent using RAG (Retrieval-Augmented Generation) architecture based on clinical guidelines, orchestrating automated customer service across WhatsApp, Instagram, and Web App.",
           "Implemented data pipelines in N8N integrated with the Chatwoot API and PostgreSQL relational database for centralized omnichannel communication.",
           "Designed database models with strict transaction isolation and SQL triggers in PostgreSQL to validate real-time concurrent scheduling, preventing booking conflicts.",
-          "Complete automation of the initial patient screening funnel, reducing response times by 100% and routing complex cases to human agents.",
+          "Automation of initial patient screening, with immediate answers to frequent questions and routing of complex cases to human agents.",
           "Integrated paid traffic conversion webhooks (Meta Pixel/Conversion API) with analytical dashboards in Grafana connected directly to the database.",
           "Developed a complete patient onboarding flow with responsive registration and medical history, validated through unit testing on AI behavior.",
         ],
@@ -933,7 +933,7 @@ export const en: TranslationSchema = {
       {
         company: "Neo Vertex",
         title: "Front-End & QA Freelance Developer",
-        date: "March/2026 – April/2026",
+        date: "March/2026 – July/2026",
         link: "https://neovertex.top",
         stack: [
           "Next.js",
@@ -945,7 +945,7 @@ export const en: TranslationSchema = {
           "Spring Boot",
         ],
         bullets: [
-          "Front-end engineering of the corporate portal built from scratch using Next.js (App Router), TypeScript, and Tailwind CSS v4, achieving top scores in Core Web Vitals.",
+          "Front-end engineering of the corporate portal built from scratch using Next.js (App Router), TypeScript, and Tailwind CSS v4, with a focus on performance and Core Web Vitals.",
           "Developed high-performance, fluid interface animations and transitions utilizing Framer Motion, following a modern, performant design system prototyped in Figma.",
           "Infrastructure setup and management on Hostinger VPS using Coolify, integrating CI/CD pipelines for dynamic previews and builds.",
           "Focused Quality Assurance (QA) role for enterprise client projects, designing manual and automated tests for REST APIs built in Java and Spring Boot.",
@@ -960,7 +960,7 @@ export const en: TranslationSchema = {
     titleHighlight: "Talk?",
     subtitle: "Let's Build Something Amazing",
     desc: "Have a project idea, want to automate something in your business, or just want to know more? Send me a message — I'll reply as quickly as possible.",
-    available: "Available for new projects",
+    available: "Available for remote freelance projects",
   },
   footer: {
     copy: "© 2026 Carlos André. All rights reserved.",
